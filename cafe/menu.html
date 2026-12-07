@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>منو | کافه نکسو</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">کافه نکسو</a>
+    <nav>
+      <a href="menu.html" aria-current="page">منو</a>
+      <a href="reserve.html">رزرو</a>
+      <a href="contact.html">تماس</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>منو</h1>
+    <p class="tagline">یه دسته رو بزن و بکش کنار تا همه‌شو ببینی.</p>
+
+    <div class="segments" role="tablist" aria-label="دسته‌بندی منو">
+      <button class="seg active" role="tab" aria-selected="true" data-target="hot">قهوه گرم</button>
+      <button class="seg" role="tab" aria-selected="false" data-target="cold">نوشیدنی سرد</button>
+      <button class="seg" role="tab" aria-selected="false" data-target="sweet">کیک و دسر</button>
+    </div>
+
+    <div class="arrows">
+      <button class="arrow" data-dir="prev" aria-label="قبلی">›</button>
+      <button class="arrow" data-dir="next" aria-label="بعدی">‹</button>
+    </div>
+
+    <div class="slider" id="hot">
+      <article class="card">
+        <div class="photo">☕</div>
+        <div class="card-body"><h3>اسپرسو</h3><p>تلخ و غلیظ، یه شات</p><span class="price">۶۵٬۰۰۰</span></div>
+      </article>
+      <article class="card">
+        <div class="photo">☕</div>
+        <div class="card-body"><h3>آمریکانو</h3><p>اسپرسو با آب داغ</p><span class="price">۷۵٬۰۰۰</span></div>
+      </article>
+      <article class="card">
+        <div class="photo">☕</div>
+        <div class="card-body"><h3>کاپوچینو</h3><p>اسپرسو، شیر و فوم</p><span class="price">۹۵٬۰۰۰</span></div>
+      </article>
+      <article class="card">
+        <div class="photo">☕</div>
+        <div class="card-body"><h3>لاته</h3><p>اسپرسو و شیر داغ و پف‌دار</p><span class="price">۱۰۵٬۰۰۰</span></div>
+      </article>
+    </div>
+
+    <div class="slider" id="cold" hidden>
+      <article class="card">
+        <div class="photo">🧊</div>
+        <div class="card-body"><h3>آیس آمریکانو</h3><p>اسپرسو روی یخ</p><span class="price">۸۵٬۰۰۰</span></div>
+      </article>
+      <article class="card">
+        <div class="photo">🧊</div>
+        <div class="card-body"><h3>آیس لاته</h3><p>اسپرسو، شیر سرد و یخ</p><span class="price">۱۱۵٬۰۰۰</span></div>
+      </article>
+      <article class="card">
+        <div class="photo">🍋</div>
+        <div class="card-body"><h3>لیموناد</h3><p>لیموی تازه و نعنا</p><span class="price">۷۰٬۰۰۰</span></div>
+      </article>
+    </div>
+
+    <div class="slider" id="sweet" hidden>
+      <article class="card">
+        <div class="photo">🍰</div>
+        <div class="card-body"><h3>چیزکیک</h3><p>با سس توت‌فرنگی</p><span class="price">۱۳۰٬۰۰۰</span></div>
+      </article>
+      <article class="card">
+        <div class="photo">🍫</div>
+        <div class="card-body"><h3>براونی</h3><p>شکلات تلخ</p><span class="price">۹۰٬۰۰۰</span></div>
+      </article>
+      <article class="card">
+        <div class="photo">🥐</div>
+        <div class="card-body"><h3>کروسان</h3><p>نرم و کره‌ای</p><span class="price">۸۰٬۰۰۰</span></div>
+      </article>
+    </div>
+  </main>
+
+  <footer>نسخه نمایشی؛ نمونه‌کار Nexo Code</footer>
+  <script src="script.js"></script>
+</body>
+</html>

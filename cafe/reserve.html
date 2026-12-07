@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>رزرو | کافه نکسو</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">کافه نکسو</a>
+    <nav>
+      <a href="menu.html">منو</a>
+      <a href="reserve.html" aria-current="page">رزرو</a>
+      <a href="contact.html">تماس</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>یه میز برات نگه داریم؟</h1>
+    <p class="tagline">اسم و شمارت رو بنویس، میز رو ما آماده می‌کنیم.</p>
+
+    <form id="rf" class="box">
+      <div class="field">
+        <label for="name">اسمت</label>
+        <input id="name" required autocomplete="name">
+      </div>
+      <div class="field">
+        <label for="phone">شمارت</label>
+        <input id="phone" type="tel" inputmode="tel" required autocomplete="tel">
+      </div>
+      <div class="field">
+        <label for="day">کدوم روز؟</label>
+        <select id="day"></select>
+      </div>
+      <div class="row">
+        <div class="field">
+          <label for="time">چه ساعتی؟</label>
+          <select id="time"></select>
+        </div>
+        <div class="field">
+          <label for="guests">چند نفرید؟</label>
+          <select id="guests"></select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="note">حرفی داری؟ (اختیاری)</label>
+        <textarea id="note"></textarea>
+      </div>
+      <button class="btn primary submit" type="submit">میز رو برام نگه دار</button>
+      <p class="ok" id="ok" role="status" hidden></p>
+    </form>
+  </main>
+
+  <footer>نسخه نمایشی؛ نمونه‌کار Nexo Code</footer>
+  <script src="script.js"></script>
+</body>
+</html>
